@@ -1,0 +1,9 @@
+{
+  "name": "hackathon-kit",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "For hackathons: a kickoff doc with one user, three features and a freeze time, a scope guard, a deterministic offline demo, a pitch builder, a submission checklist, a judge agent, and a warning hook once the freeze has passed.",
+  "author": {
+    "name": "Gurpreet"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "TODO: full name",
+  "role": "TODO: one line, e.g. what you build and what you are looking for",
+  "location": "TODO",
+  "summary": "TODO: two or three sentences. Only facts you can back up.",
+  "links": {
+    "email": "TODO",
+    "github": "TODO",
+    "linkedin": "TODO",
+    "resume": "TODO: path or URL to the PDF"
+  },
+  "skills": [
+    {
+      "group": "TODO: e.g. Backend",
+      "items": ["TODO"]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "TODO-short-id",
+      "name": "TODO",
+      "problem": "TODO: who had what problem, in one or two sentences",
+      "what_i_built": "TODO: what you made and your own part in it",
+      "stack": ["TODO"],
+      "live": "TODO: URL, or null if there is no live demo",
+      "repo": "TODO: URL",
+      "image": "TODO: path under public/, plus real alt text below",
+      "image_alt": "TODO: what the screenshot shows",
+      "highlights": [
+        {
+          "text": "TODO: one result or feature",
+          "evidence": "TODO: test, file, or link that backs it; null means it is not shown"
+        }
+      ],
+      "known_gaps": ["TODO: what does not work yet or was not measured"]
+    }
+  ]
+}

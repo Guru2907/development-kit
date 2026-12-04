@@ -1,0 +1,18 @@
+{
+  "description": "frontend-kit: lint the file that was just edited, if the project has a lint script and a local linter. Reports problems; never blocks.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/lint_on_edit.py"],
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

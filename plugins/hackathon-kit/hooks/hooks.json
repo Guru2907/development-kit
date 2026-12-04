@@ -1,0 +1,18 @@
+{
+  "description": "hackathon-kit: once FREEZE_AT in docs/HACKATHON.md has passed, warn on every code edit that only bug fixes are allowed. Warns; never blocks.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/freeze_warn.py"],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

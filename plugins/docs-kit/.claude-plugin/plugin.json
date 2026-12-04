@@ -1,0 +1,9 @@
+{
+  "name": "docs-kit",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "For project write-ups: a recruiter-ready README, architecture diagrams from the real code, a decisions log, changelog entries, resume bullets and a LinkedIn launch post, plus a read-only docs checker. No invented numbers.",
+  "author": {
+    "name": "Gurpreet"
+  }
+}

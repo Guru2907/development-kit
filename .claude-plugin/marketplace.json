@@ -1,0 +1,34 @@
+{
+  "name": "development-kit",
+  "description": "Gurpreet's personal Claude Code kits: project rules, guard hooks, and skills for frontend, backend, docs and hackathons.",
+  "owner": {
+    "name": "Gurpreet"
+  },
+  "plugins": [
+    {
+      "name": "core-kit",
+      "source": "./plugins/core-kit",
+      "description": "For every project: project setup, feature planning, session handoff, commit messages, honest-claims check, review agents, and git/secret guard hooks."
+    },
+    {
+      "name": "frontend-kit",
+      "source": "./plugins/frontend-kit",
+      "description": "For React + Vite + Tailwind v4 projects: design brief, one-section builds checked in a real browser, UI states, responsive, accessibility and performance passes, review agents, a lint-on-edit hook, and Playwright + Context7 MCP servers."
+    },
+    {
+      "name": "backend-kit",
+      "source": "./plugins/backend-kit",
+      "description": "For FastAPI + SQLAlchemy and Express backends: endpoints with tests, models and migrations, auth, LLM clients with fallbacks, RAG, guardrails, rate limits, error handling, deploy and CI, plus review agents and a lint-on-edit hook."
+    },
+    {
+      "name": "docs-kit",
+      "source": "./plugins/docs-kit",
+      "description": "For project write-ups: a recruiter-ready README, architecture diagrams from the real code, a decisions log, changelog entries, resume bullets and a LinkedIn launch post, plus a read-only docs checker. No invented numbers."
+    },
+    {
+      "name": "hackathon-kit",
+      "source": "./plugins/hackathon-kit",
+      "description": "For hackathons: a kickoff doc with one user, three features and a freeze time, a scope guard, a deterministic offline demo, a pitch builder, a submission checklist, a judge agent, and a warning hook once the freeze has passed."
+    }
+  ]
+}

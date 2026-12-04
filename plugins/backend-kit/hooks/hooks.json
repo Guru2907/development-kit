@@ -1,0 +1,43 @@
+{
+  "description": "backend-kit: lint the file that was just edited (reports, never blocks); keep the test-writer agent to test files; optionally run related tests when Claude stops (off unless GK_TESTS_ON_STOP is set).",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/test_writer_guard.py"],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/lint_on_edit.py"],
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/tests_on_stop.py"],
+            "timeout": 200
+          }
+        ]
+      }
+    ]
+  }
+}

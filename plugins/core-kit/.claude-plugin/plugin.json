@@ -1,0 +1,9 @@
+{
+  "name": "core-kit",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "For every project: project setup, feature planning, session handoff, commit messages, honest-claims check, review agents, and git/secret guard hooks.",
+  "author": {
+    "name": "Gurpreet"
+  }
+}

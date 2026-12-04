@@ -1,0 +1,9 @@
+{
+  "name": "backend-kit",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "For FastAPI + SQLAlchemy and Express backends: endpoints with tests, models and migrations, auth, LLM clients with fallbacks, RAG, guardrails, rate limits, error handling, deploy and CI, plus review agents and a lint-on-edit hook.",
+  "author": {
+    "name": "Gurpreet"
+  }
+}

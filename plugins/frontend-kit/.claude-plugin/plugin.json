@@ -1,0 +1,9 @@
+{
+  "name": "frontend-kit",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "For React + Vite + Tailwind v4 projects: design brief, one-section builds checked in a real browser, UI states, responsive, accessibility and performance passes, review agents, a lint-on-edit hook, and Playwright + Context7 MCP servers.",
+  "author": {
+    "name": "Gurpreet"
+  }
+}

@@ -1,0 +1,57 @@
+# Lint and test a Node backend. Runs fully offline: no secrets needed.
+#
+# Copy to .github/workflows/ci.yml and adjust:
+#   - node-version to match the project
+#   - working-directory if the backend is in a subfolder (see the commented lines)
+#   - the MongoDB service: remove it if tests use an in-memory database
+#
+# Check that the action versions below are still the current major versions.
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # defaults:
+    #   run:
+    #     working-directory: server
+    services:
+      mongo:
+        image: mongo:7
+        ports:
+          - 27017:27017
+    env:
+      NODE_ENV: test
+      MONGODB_URI: mongodb://localhost:27017/test
+      LLM_MODE: replay
+      JWT_SECRET: ci-only-not-a-real-secret
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          # cache-dependency-path: server/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint --if-present
+
+      - name: Test
+        run: npm test
